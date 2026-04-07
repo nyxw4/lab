@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="canvas" width="400" height="400"></canvas>
+
+    <script type="text/javascript">
+        let canvas = document.getElementById('canvas')
+        let ctx = canvas.getContext('2d')
+        
+        ctx.beginPath();
+        
+        ctx.fillStyle = 'yellow';
+        ctx.arc(285, 100, 50, 0*Math.PI, 2*Math.PI);
+        ctx.fill();
+        ctx.closePath();
+        
+        ctx.beginPath();
+        ctx.fillStyle = 'gray';
+        ctx.fillRect(0, 300, 400, 100);
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.beginPath();
+        ctx.fillStyle = 'brown';
+        ctx.fillRect(150, 200, 100, 100);
+        ctx.textAlign = "center";
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.beginPath();
+        ctx.fillStyle = 'pink';
+        ctx.moveTo(150, 200);
+        ctx.lineTo(200, 150);
+        ctx.lineTo(250, 200);
+        ctx.textAlign = "center";
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.beginPath();
+        ctx.fillStyle = 'blue';
+        ctx.fillRect(160, 230, 30, 30);
+        ctx.textAlign = "center";
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.beginPath();
+        ctx.fillStyle = 'blue';
+        ctx.fillRect(210, 230, 30, 30);
+        ctx.textAlign = "center";
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.beginPath();
+        ctx.fillStyle = 'white';
+        ctx.fillRect(190, 260, 20, 40);
+        ctx.textAlign = "center";
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.beginPath();
+        ctx.fillStyle = 'brown';
+        ctx.fillRect(60, 240, 20, 60);
+        ctx.textAlign = "center";
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.fillStyle = 'green';
+        ctx.arc(70, 220, 30, 0*Math.PI, 2*Math.PI);
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.beginPath();
+        ctx.fillStyle = 'brown';
+        ctx.fillRect(350, 310, 20, 60);
+        ctx.textAlign = "center";
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.fillStyle = 'green';
+        ctx.arc(360, 290, 30, 0*Math.PI, 2*Math.PI);
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.beginPath();
+        ctx.fillStyle = 'blue';
+        ctx.fillRect(0, 280, 60, 80);
+        ctx.textAlign = "center";
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.fillStyle = 'blue';
+        ctx.arc(0, 280, 60, 0*Math.PI, 2*Math.PI);
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.beginPath();
+        ctx.fillStyle = 'blue';
+        ctx.fillRect(0, 340, 195, 60);
+        ctx.textAlign = "center";
+        ctx.fill();
+        ctx.closePath();
+
+        ctx.fillStyle = 'blue';
+        ctx.arc(200, 380, 40, 0*Math.PI, 2*Math.PI);
+        ctx.fill();
+        ctx.closePath();
+
+
+    </script>
+</body>
+</html>
